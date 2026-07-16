@@ -42,8 +42,8 @@ export function PaymentUploadModal({ orderId, amount }: PaymentUploadModalProps)
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger asChild>
-        <Button className="w-full">Upload Payment Proof</Button>
+      <DialogTrigger render={<Button className="w-full" />}>
+        Upload Payment Proof
       </DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">
         <DialogHeader>
