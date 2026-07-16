@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { getSignedUrl } from '@/app/actions/user'
+import { getSignedUrl } from '@/app/actions/public'
 import { Button } from '@/components/ui/button'
 
 export function DownloadProductButton({ productId }: { productId: string }) {
