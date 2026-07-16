@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { uploadPaymentProof } from '@/app/actions/user'
+import { uploadPaymentProof } from '@/app/actions/public'
 import { Button } from '@/components/ui/button'
 import {
   Dialog,
